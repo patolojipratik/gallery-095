@@ -1,0 +1,15 @@
+{
+  "gallery_id": "gallery-095",
+  "source_name": "seminom.svs",
+  "source_format": "SVS",
+  "width": 31296,
+  "height": 24384,
+  "total_tiles": 3986,
+  "completed_tiles": 3986,
+  "has_label": false,
+  "jpeg_quality": 72,
+  "jpeg_subsampling": 2,
+  "tile_size": 512,
+  "super_tile_size": 2048,
+  "encode_workers": 4
+}
